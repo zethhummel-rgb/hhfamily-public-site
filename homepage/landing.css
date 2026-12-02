@@ -245,7 +245,7 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--heading); }
   letter-spacing: -.038em;
   text-wrap: balance;
 }
-.feature-copy p, .closing p, .calendar-info p {
+.feature-copy p, .closing p {
   max-width: 39ch;
   margin: 10px 0 0;
   color: var(--muted);
@@ -260,7 +260,10 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--heading); }
   padding: clamp(12px, 3vw, 33px);
   border-radius: clamp(16px, 2vw, 25px);
 }
-.feature-calendar { background: #e9efe5; }
+.feature-calendar { background: #e9efe5; gap: 12px; }
+#google { scroll-margin-top: 20px; }
+.calendar-preview-copy { width: min(100%, 460px); margin: 0; line-height: 1.4; }
+.calendar-preview-copy span { display: block; margin-top: 3px; color: var(--muted); font-size: .9rem; }
 .feature-meals { background: #f3ede0; }
 .feature-invites { background: #f1e8e9; }
 .feature-reminders { background: #e5eeeb; }
@@ -326,6 +329,7 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--heading); }
     z-index: 1;
   }
   .feature-stage .screen-crop { width: min(100%, 395px); }
+  .feature-stage .calendar-preview-copy { width: min(100%, 395px); }
   .feature-story.can-reveal-inline .feature-preview .feature-art {
     opacity: .62;
     transform: translateY(12px);
@@ -337,13 +341,6 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--heading); }
   }
 }
 
-.calendar-info {
-  scroll-margin-top: 20px;
-  padding-block: clamp(24px, 3.3vw, 42px);
-  border-top: 1px solid var(--line);
-}
-.calendar-info p { max-width: 66ch; margin-bottom: 12px; }
-
 .closing {
   display: flex;
   flex-wrap: wrap;
@@ -353,7 +350,7 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--heading); }
   padding-block: clamp(24px, 3.3vw, 42px);
   border-top: 1px solid var(--line);
 }
-.closing h2, .calendar-info h2 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); letter-spacing: -.04em; }
+.closing h2 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); letter-spacing: -.04em; }
 
 .joining h2 { font-size: 1.35rem; }
 .request-card p { color: var(--muted); line-height: 1.6; }

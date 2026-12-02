@@ -8,7 +8,7 @@
   <meta name="description" content="HH Family is a shared family planner for your phone. Keep everyone’s plans, meals, and groceries together.">
   <title>HH Family · Humble Home App</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-  <link rel="stylesheet" href="./homepage/landing.css?v=home-showcase">
+  <link rel="stylesheet" href="./homepage/landing.css?v=google-calendar-preview">
   <script src="./homepage/home-motion.js?v=home-showcase" defer></script>
 </head>
 <body>
@@ -54,12 +54,13 @@
       <h2 id="explore-title">A day with HH</h2>
       <div class="feature-story" data-feature-story>
         <div class="feature-steps">
-          <article class="feature-preview">
+          <article class="feature-preview" id="google">
             <div class="feature-copy">
               <h3>See who’s going where</h3>
-              <p>Keep pickups, practices, and weekend plans on one shared calendar. Sync them with Google Calendar if you like.</p>
+              <p>Keep pickups, practices, and weekend plans on one shared calendar.</p>
             </div>
             <div class="feature-art feature-calendar" data-highlight-art>
+              <p class="calendar-preview-copy"><strong>Google Calendar sync</strong><span>Connect your own account for two-way sync and optional Google reminders.</span></p>
               <div class="screen-crop">
                 <img src="./homepage/screens/calendar.webp" alt="HH’s family agenda shows upcoming events and the colour-coded people going to each one." width="780" height="910" loading="lazy" decoding="async">
               </div>
@@ -128,13 +129,6 @@
         </div>
         <div class="feature-stage" role="group" aria-label="HH app previews" hidden></div>
       </div>
-    </section>
-
-    <section class="calendar-info frame" id="google" aria-labelledby="google-title">
-      <h2 id="google-title">Your family calendar, in Google too.</h2>
-      <p>Each household member can connect their own Google account from <strong>Settings → Calendar</strong>. HH creates a dedicated Google calendar for your shared plans. Add, edit, or delete an event in either app, and the change syncs both ways.</p>
-      <p>Want an alert from both apps? Turn on <strong>Also remind me in Google Calendar</strong> to copy your HH reminder times for timed events.</p>
-      <a href="./privacy.html#google-calendar">Read about Google access and privacy</a>
     </section>
 
     <section class="closing frame" id="request" aria-labelledby="closing-title">
