@@ -131,13 +131,14 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--heading); }
   font-size: clamp(1.04rem, 1.65vw, 1.28rem);
   line-height: 1.55;
 }
-.hero-actions, .closing-actions {
+.hero-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 9px 19px;
+  margin-top: 22px;
 }
-.hero-actions { margin-top: 22px; }
+.hero-copy { container-type: inline-size; }
 .hero p { max-width: 40ch; }
 .hero .calendar-support { max-width: none; margin-top: 4px; font-size: .9rem; }
 .calendar-support a { display: inline-block; min-height: 44px; padding-block: 11px; }
@@ -351,6 +352,19 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--heading); }
   border-top: 1px solid var(--line);
 }
 .closing h2 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); letter-spacing: -.04em; }
+.closing-actions { display: grid; justify-items: start; }
+.hero .invite-note, .closing .invite-note {
+  max-width: 46ch;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: .95rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.hero-actions .invite-note { flex: 0 0 100%; max-width: none; margin: 0; order: 1; }
+@container (max-width: 22rem) {
+  .hero-actions .text-action { order: 2; }
+}
 
 .joining h2 { font-size: 1.35rem; }
 .request-card p { color: var(--muted); line-height: 1.6; }
