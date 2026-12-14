@@ -4,150 +4,241 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <meta name="theme-color" content="#f7f9f5">
-  <meta name="description" content="HH Family is a shared family planner for your phone. Keep everyone’s plans, meals, and groceries together.">
+  <meta name="theme-color" content="#fffaf1">
+  <meta name="description" content="HH Family is a shared family planner for your phone. Keep everyone’s plans, meals, groceries and to-dos together.">
   <title>HH Family · Humble Home App</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-  <link rel="stylesheet" href="./homepage/landing.css?v=free-pilot-invite">
-  <script src="./homepage/home-motion.js?v=home-showcase" defer></script>
+  <link rel="stylesheet" href="./homepage/weekend.css?v=1">
+  <script src="./homepage/weekend.js?v=1" defer></script>
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="home-header">
-    <div class="site-header home-header-inner">
-      <a class="wordmark" href="./index.html" aria-label="HH Family home">
-        <img src="./icons/hh-180.png" alt="" width="48" height="48">
-        <span>HH Family<small>Humble Home App</small></span>
-      </a>
-      <nav class="main-nav" aria-label="Main">
-        <a class="nav-features" href="#explore">How it works</a>
-        <a href="./about-hh.html">About HH</a>
-        <a href="https://app.hhfamily.ca/" data-app-return>Sign in</a>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:0;height:0;position:absolute"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 4 13C-2 6 7 0 12 6c5-6 14 0 8 7Z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8ZM8 10V6a4 4 0 0 1 8 0v4M9 15l2 2 4-4"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 14h.2m3.8 0h.2M16 14h.2m-8.2 3h.2m3.8 0h.2"/></symbol>
+<symbol id="fork" viewBox="0 0 24 24"><path d="M3 3v5q0 4 4 4t4-4V3M7 3v18m12 0V3q-5 0-5 9h5"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 5v6q0 7 9 11 9-4 9-11V5L12 2Z M8 11l3 3 5-5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M9 20q3 4 6 0M10 4q2-4 4 0M6 10a6 6 0 1 1 12 0c0 4 1 6 3 7H3c2-1 3-3 3-7Z"/></symbol>
+<symbol id="note" viewBox="0 0 24 24"><path d="M14 21H5q-2 0-2-2V5q0-2 2-2h14q2 0 2 2v9l-7 7v-5q0-2 2-2h5M7 8h10M7 12h4"/></symbol>
+<symbol id="mobile" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/></symbol>
+<symbol id="tack" viewBox="0 0 24 24"><path d="m14 2 8 8-3 1-5 4-1 5-9-9 5-1 4-5Zm-5.5 13L2 22"/></symbol>
+<symbol id="sync" viewBox="0 0 24 24"><path d="M4 11a8 8 0 0 1 14-5l2 2m0-5v5h-5M20 13a8 8 0 0 1-14 5l-2-2m0 5v-5h5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="m2 6 2 2 4-5M11 6h10M11 12h10M11 18h10M2 17l2 2 4-5"/></symbol>
+<symbol id="swatch" viewBox="0 0 24 24"><path d="M3 17V3h6v14a3 3 0 0 1-6 0Zm6-7 6-6 5 5L8 20m6-6h7v6H6M6 16v.5"/></symbol>
+<symbol id="house" viewBox="0 0 24 24"><path d="M3 10 12 2l9 8v9q0 2-2 2h-5v-7h-4v7H5q-2 0-2-2Z"/></symbol>
+</defs></svg>
+  <header>
+    <div class="frame nav">
+      <a class="logo" href="./" aria-label="HH Family home"><img src="./icons/hh-180.png" width="44" height="44" alt="">HH Family</a>
+      <nav class="links" aria-label="Main">
+        <a class="siteNav" href="#explore">How it works</a>
+        <a class="siteNav" href="#inside">Inside the app</a>
+        <a class="siteNav" data-answers href="#questions">FAQs</a>
+        <a class="siteNav" data-about href="./about-hh.html">About HH</a>
+        <a class="sign-in" href="https://app.hhfamily.ca/" data-app-return>Sign in</a>
+        <a class="navcta" href="./signup.html">Sign up free <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </nav>
     </div>
   </header>
-
-  <main id="main" class="home-main">
-    <section class="hero home-showcase frame" aria-labelledby="title">
-      <div class="hero-copy">
-        <h1 id="title">See what’s coming up for everyone.</h1>
-        <p>A shared family planner for your phone. Keep everyone’s plans, meals, and groceries together.</p>
-        <div class="hero-actions">
-          <a class="action primary" href="https://app.hhfamily.ca/request-invitation.html" aria-describedby="hero-invite-note">Request a free invite</a>
-          <p class="invite-note" id="hero-invite-note"><strong>The pilot is free. No credit card needed.</strong> I’m Zeth, and I’ll get back to you by email within 24 hours.</p>
-          <a class="text-action" href="#explore">See how it works <span aria-hidden="true">→</span></a>
-        </div>
-        <p class="calendar-support"><a href="#google">Sync with Google Calendar</a></p>
+  <main id="main" tabindex="-1">
+    <div class="hero">
+    <div class="scene"><img src="./homepage/pizza.webp" width="1536" height="1024" fetchpriority="high" alt="A father and daughter making pizza together">
+    <div class="ticket"><i class="mark"><svg aria-hidden="true"><use href="#fork"/></svg></i><div><small>FRIDAY · SUPPER</small><strong>Homemade pizza</strong></div><span><svg aria-hidden="true"><use href="#ok"/></svg></span></div></div>
+    <div class="frame"><div class="intro">
+    <div class="kicker"><i></i> The shared family planner</div>
+    <h1 id="title">Less planning.<br><em>More pizza nights.</em></h1>
+    <p>Plan supper, share a grocery list and keep everyone’s schedule on one family calendar.</p><div class="action">
+         <a class="cta" href="./signup.html">Sign up free <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+         <div class="fine"><svg aria-hidden="true"><use href="#mail"/></svg><span>No credit card · Email reply within 24 hours</span></div></div>
+    </div></div>
+    </div>
+    <section id="explore" class="chapter">
+     <div class="frame arrange">
+      <div class="words">
+       <div class="stamp"><svg aria-hidden="true"><use href="#fork"/></svg>Friday <i></i> Meal planner & groceries</div>
+       <h2>Who’s grabbing<br><em id="need">the mozzarella?</em></h2>
+       <p>Pick supper, then tap an ingredient on Alex’s phone. Watch it land on Sam’s shopping list.</p>
+       <div class="options" role="group" aria-label="Pick a sample meal">
+        <button aria-pressed="true" data-menu="0">Pizza</button>
+           <button aria-pressed="false" data-menu="1">Tacos</button>
+           <button aria-pressed="false" data-menu="2">Pancakes</button>
+       </div>
       </div>
-      <figure class="home-preview">
-        <div class="preview-stage">
-          <div class="preview-phone">
-            <div class="preview-home-screen">
-              <img src="./homepage/screens/home.webp" alt="The sample Maple House home shows today’s meals and an upcoming hockey practice." width="780" height="1170" fetchpriority="high">
-            </div>
-          </div>
-        </div>
-        <figcaption>HH Home in a sample household</figcaption>
-      </figure>
+      <div class="pizzaSample" id="meal-planner"><div class="demo">
+    <div class="groceries-art" aria-hidden="true"><img alt="" src="./homepage/groceries.webp" loading="lazy" decoding="async"></div>
+    <div class="two"><div class="device mini"><div class="screen"><div class="person"><i>A</i>Alex’s phone</div><div class="gtitle">Groceries</div><div class="gro"><span></span>Pizza dough</div><div class="gro"><span></span>Basil</div><button class="add-ingredient" aria-pressed="false"><svg aria-hidden="true"><use href="#plus"/></svg><span>Mozzarella</span></button></div></div>
+    <div class="syncSymbol" aria-hidden="true">↔</div>
+    <div class="device mini"><div class="screen"><div class="person"><i>S</i>Sam’s phone</div><div class="gtitle">Groceries</div><div class="gro"><span></span>Pizza dough</div><div class="gro"><span></span>Basil</div><div class="gro grow"><span></span>Mozzarella</div></div></div>
+    </div>
+    <div class="caption" aria-live="polite"><svg aria-hidden="true" viewBox="0 0 52 45"><path d="M49 40Q8 45 6 6m-5 11L6 5l12 8"/></svg><span>Tap + Mozzarella</span></div></div></div>
+     </div>
     </section>
 
-    <section class="highlights frame" id="explore" aria-labelledby="explore-title">
-      <h2 id="explore-title">A day with HH</h2>
-      <div class="feature-story" data-feature-story>
-        <div class="feature-steps">
-          <article class="feature-preview" id="google">
-            <div class="feature-copy">
-              <h3>See who’s going where</h3>
-              <p>Keep pickups, practices, and weekend plans on one shared calendar.</p>
-            </div>
-            <div class="feature-art feature-calendar" data-highlight-art>
-              <p class="calendar-preview-copy"><strong>Google Calendar sync</strong><span>Connect your own account for two-way sync and optional Google reminders.</span></p>
-              <div class="screen-crop">
-                <img src="./homepage/screens/calendar.webp" alt="HH’s family agenda shows upcoming events and the colour-coded people going to each one." width="780" height="910" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </article>
-
-          <article class="feature-preview">
-            <div class="feature-copy">
-              <h3 id="meal-planner">Turn meal plans into groceries</h3>
-              <p>Pick the ingredients you need and add them to your shared shopping list.</p>
-            </div>
-            <div class="feature-art feature-meals" data-highlight-art>
-              <div class="screen-crop">
-                <img src="./homepage/screens/meal-ingredients.webp" alt="The meal planner lets you select eggs and blueberries from a recipe and add them to groceries." width="664" height="444" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </article>
-
-          <article class="feature-preview">
-            <div class="feature-copy">
-              <h3>Know who’s coming</h3>
-              <p>Invite friends to an event and see their replies in HH.</p>
-            </div>
-            <div class="feature-art feature-invites" data-highlight-art>
-              <div class="screen-crop preview-rsvp">
-                <img src="./homepage/screens/rsvp.webp" alt="A Sunday dinner invitation in HH shows the event details and the Yes, Maybe, and No reply options." width="780" height="910" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </article>
-
-          <article class="feature-preview">
-            <div class="feature-copy">
-              <h3>To Do &amp; Reminders</h3>
-              <p>Assign chores and errands to family members, and set a reminder when a task needs one.</p>
-            </div>
-            <div class="feature-art feature-reminders" data-highlight-art>
-              <div class="screen-crop">
-                <img src="./homepage/screens/reminders.webp" alt="The to-do list shows a timed hockey bag task for Riley and library returns for Sam." width="780" height="910" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </article>
-
-          <article class="feature-preview">
-            <div class="feature-copy">
-              <h3>Family notes</h3>
-              <p>Share details like the school pickup routine, and pin the checklists everyone needs to find quickly.</p>
-            </div>
-            <div class="feature-art feature-notes" data-highlight-art>
-              <div class="screen-crop">
-                <img src="./homepage/screens/notes.webp" alt="A pinned family note lists what to pack in the rink bag." width="780" height="910" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </article>
-
-          <article class="feature-preview">
-            <div class="feature-copy">
-              <h3>Colour palettes</h3>
-              <p>Pick a palette for your own view of HH. Sage &amp; Linen pairs soft greens with warm whites.</p>
-            </div>
-            <div class="feature-art feature-palettes" data-highlight-art>
-              <div class="screen-crop">
-                <img src="./homepage/screens/appearance-sage.png" alt="The HH colour palette picker with Sage &amp; Linen selected." width="724" height="728" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </article>
+    <section id="google" class="chapter">
+     <div class="frame">
+      <div class="arrange">
+       <div class="words">
+        <div class="stamp"><svg aria-hidden="true"><use href="#cal"/></svg>Saturday <i></i> Family calendar</div>
+        <h2>What time<br><em>is practice?</em></h2>
+        <p>Everyone can see the time, the rink and who’s going. Pick a day to see what else is on.</p>
+       </div>
+       <figure class="moment rinkPhoto"><img src="./homepage/rink.webp" loading="lazy" decoding="async" width="1254" height="1254" alt="A young hockey player sharing a fist bump with her dad by the rink.">
+        <figcaption><svg aria-hidden="true"><use href="#pin"/></svg>Maple Rink</figcaption></figure>
+       <div class="dayinfo">
+        <div class="agenda">
+         <div class="aghead"><strong>November</strong><span>Sample weekend</span></div>
+         <div class="daybuttons" role="group" aria-label="Preview the weekend calendar">
+          <button data-day="0" aria-pressed="false">Fri <b>13</b></button>
+          <button data-day="1" aria-pressed="true">Sat <b>14</b></button>
+          <button data-day="2" aria-pressed="false">Sun <b>15</b></button>
+         </div>
+         <div id="daylist" aria-live="polite">
+          <div class="eventRow"><time>10:00 a.m.</time><div><strong>Hockey practice</strong><small>Riley · Maple Rink</small></div></div>
+          <div class="eventRow"><time>2:00 p.m.</time><div><strong>Library stop</strong><small>Sam · Maple Library</small></div></div>
+         </div>
         </div>
-        <div class="feature-stage" role="group" aria-label="HH app previews" hidden></div>
+        <div class="calendarSync"><svg aria-hidden="true"><use href="#sync"/></svg><span>Two-way sync with <strong>Google Calendar</strong> or <strong>Outlook</strong> is optional.</span></div>
+       </div>
       </div>
+      <div class="prep" id="prep">
+       <div class="chores">
+        <div class="miniheading"><svg aria-hidden="true"><use href="#bell"/></svg>To-dos & reminders</div>
+        <h3>Ready for the rink?</h3>
+        <p>Give everyone a job and a reminder. Tap a task when it’s done.</p>
+        <div id="jobs">
+         <button aria-pressed="false"><i><svg aria-hidden="true"><use href="#ok"/></svg></i><span>Pack the hockey bag<small>Riley · 9:00 a.m.</small></span></button>
+         <button aria-pressed="false"><i><svg aria-hidden="true"><use href="#ok"/></svg></i><span>Fill the water bottles<small>Alex · 9:15 a.m.</small></span></button>
+        </div>
+        <div class="progress"><div><i></i></div><span aria-live="polite" id="jobstate">0 of 2 done</span></div>
+       </div>
+       <div class="note">
+        <div class="miniheading"><svg aria-hidden="true"><use href="#note"/></svg>Family notes</div>
+        <h3>What goes in the bag?</h3>
+        <p>Pin the packing list where everyone can find it again next Saturday.</p>
+        <article class="paper">
+         <span class="adhesive"></span>
+         <div><svg aria-hidden="true"><use href="#tack"/></svg>Pinned</div><strong>Rink bag checklist</strong>
+         <span>Skates, helmet, water bottle<br>and a spare pair of socks.</span>
+         <svg class="boot" viewBox="0 0 140 134" aria-hidden="true">
+    <g transform="rotate(13 73 65)" stroke="#22493f" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3">
+    <path d="M22 97l3 11 0 6m15-17-3 15m41-15v14m11-14 3 13" fill="none"/>
+    <path d="M16 115q42 6 90-2 12-2 18-13" stroke-width="5" fill="none"/>
+    <path d="M13 25q2-8 13-9l32-3q6-1 8 9l5 30c12 16 20 17 37 20q20 4 15 19-5 10-34 11H49l-3-5-3 5H14Z" fill="#235146"/>
+    <path d="M15 23Q45 13 56 18l-5 18q-15-5-36 4Z" fill="#f2c979"/><path d="M15 46q33-14 46 11t47 16q12 3 12 11T88 93H17Z" fill="#fffff2"/>
+    <path d="M16 63q16-6 29 1t24 18H15" fill="#86a294"/><path d="M57 24 71 23M57 33l13-1M58 42l14-1M59 52l16-2M65 62l15-6M73 70l12-9M82 77l11-10" stroke="#fae7c6" stroke-width="4"/>
+    <path d="M62 21q-9-19 4-16t4 17Q84 0 91 11T70 22q24 6 25 23" fill="none" stroke="#a55237" stroke-width="3.8"/>
+    </g></svg>
+
+        </article>
+       </div>
+      </div>
+     </div>
     </section>
 
-    <section class="closing frame" id="request" aria-labelledby="closing-title">
-      <h2 id="closing-title">Ready to try HH?</h2>
-      <div class="closing-actions">
-        <a class="action primary" href="https://app.hhfamily.ca/request-invitation.html" aria-describedby="closing-invite-note">Request a free invite</a>
-        <p class="invite-note" id="closing-invite-note"><strong>The pilot is free. No credit card needed.</strong> I’m Zeth, and I’ll get back to you by email within 24 hours.</p>
+    <section class="chapter" id="guests">
+     <div class="frame arrange">
+      <div class="words">
+       <div class="stamp"><svg aria-hidden="true"><use href="#mail"/></svg>Sunday <i></i> Invitations & RSVPs</div>
+       <h2>Is Nana coming<br><em>for supper?</em></h2>
+       <p>Invite guests by email and see their replies in HH. Try answering as Nana.</p>
       </div>
+      <figure class="moment supperPhoto"><img src="./homepage/supper.webp" loading="lazy" decoding="async" width="1536" height="1024" alt="A grandmother and granddaughter laughing together over Sunday supper."></figure>
+      <div class="inviteExample">
+       <div class="ticketTop"><span><img src="./icons/hh-180.png" loading="lazy" decoding="async" alt="">HH Family</span><small>Sample invite</small></div>
+       <h3>Sunday supper</h3>
+       <div class="at"><svg aria-hidden="true"><use href="#cal"/></svg>Nov 15 · 6:00 p.m. at Alex’s place</div>
+       <div class="replies" role="group" aria-label="Try a sample reply as Nana"><button data-reply="0" aria-pressed="false">Yes</button>
+           <button data-reply="1" aria-pressed="false">Maybe</button>
+           <button data-reply="2" aria-pressed="false">No</button></div>
+       <div class="nana" role="status"><i>N</i><b>Nana</b><span id="response">Awaiting reply</span></div>
+      </div>
+     </div>
     </section>
+    <section class="chapter" id="inside" aria-label="Inside HH Family">
+     <div class="frame">
+      <div class="peek">
+       <div class="words">
+        <div class="stamp"><svg aria-hidden="true"><use href="#mobile"/></svg>Inside HH Family</div>
+        <h2>A look <em>inside.</em></h2>
+        <p>Explore real app screens from a sample household.</p>
+       </div>
+       <div class="applinks" role="group" aria-label="Choose an app screen"><button data-tab="0" aria-pressed="true"><svg aria-hidden="true"><use href="#house"/></svg>Home</button>
+           <button data-tab="1" aria-pressed="false"><svg aria-hidden="true"><use href="#cal"/></svg>Calendar</button>
+           <button data-tab="2" aria-pressed="false"><svg aria-hidden="true"><use href="#fork"/></svg>Meals</button>
+           <button data-tab="3" aria-pressed="false"><svg aria-hidden="true"><use href="#list"/></svg>To-dos</button>
+           <button data-tab="4" aria-pressed="false"><svg aria-hidden="true"><use href="#note"/></svg>Notes</button>
+           <button data-tab="5" aria-pressed="false"><svg aria-hidden="true"><use href="#swatch"/></svg>Colours</button></div>
+       <div class="viewer">
+        <div class="screenframe"><div id="screenstack">
+            <img src="./homepage/screens/home.webp" loading="lazy" decoding="async" alt="A sample day with meals and hockey practice" aria-hidden="false">
+            <img src="./homepage/screens/calendar.webp" loading="lazy" decoding="async" alt="An agenda for the weekend at Maple House" aria-hidden="true">
+            <img src="./homepage/screens/meals.webp" loading="lazy" decoding="async" alt="Berry pancakes in the HH meal planner" aria-hidden="true">
+            <img src="./homepage/screens/reminders.webp" loading="lazy" decoding="async" alt="A reminder to pack the hockey bag" aria-hidden="true">
+            <img src="./homepage/screens/notes.webp" loading="lazy" decoding="async" alt="A rink bag checklist pinned in family notes" aria-hidden="true">
+            <img src="./homepage/screens/appearance-sage.png" loading="lazy" decoding="async" alt="The colour palette picker with Sage and Linen selected" aria-hidden="true"></div></div>
+        <div class="pager"><button aria-label="Previous screen" data-turn="-1"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+         <span id="progresslabel" role="status">Home · 1 of 6</span>
+         <button aria-label="Next screen" data-turn="1"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="frame questions chapter" id="questions">
+     <div class="words"><div class="stamp"><svg aria-hidden="true"><use href="#heart"/></svg>Before you sign up</div><h2>A few things<br><em>you might ask.</em></h2></div>
+     <div class="accordion">
+      <details><summary>Is the pilot really free?</summary><p>Yes. There’s no charge to try HH Family during the pilot and no credit card to enter. I’d love to hear what works for your family and what could be better.</p></details>
+      <details><summary>What happens after I sign up?</summary><p>Send your name and email address. I’ll review your request and email you within 24 hours. Once approved, your invitation link walks you through setting up your household.</p></details>
+      <details><summary>Do I need to download an app?</summary><p>HH Family runs in your phone’s browser. You can also add it to your home screen to open it like an app.</p></details>
+      <details><summary>Who can see our plans?</summary><p>Your household shares its plans. Guests can see event details you send them. If you connect a calendar, that calendar’s sharing settings also apply. <a href="./privacy.html" target="_blank" rel="noopener noreferrer">Read our privacy policy</a>.</p></details>
+      <details><summary>What if my family already uses HH?</summary><p>Ask the person managing your household to invite you. If they already did, use the link in their email to join the same home.</p></details>
+     </div>
+    </section>
+    <section id="request"><div class="frame goodbye">
+     <div class="finishwords"><div class="stamp"><svg aria-hidden="true"><use href="#heart"/></svg>A note from Zeth</div>
+     <h2>Try it with <em>your family.</em></h2>
+     <p>I built HH Family for my own home. I’d love for yours to try it and tell me what would make your week easier.</p>
+     <div class="action">
+         <a class="cta" href="./signup.html">Sign up free <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+         <div class="fine"><svg aria-hidden="true"><use href="#mail"/></svg><span>No credit card · Email reply within 24 hours</span></div></div></div>
+     <div class="artwork" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 610" preserveAspectRatio="xMidYMax slice" class="land" aria-hidden="true">
+    <defs>
+    <linearGradient id="sky" x2=".1" y2="1"><stop stop-color="#e2eadf"/><stop offset=".62" stop-color="#faf2d7"/><stop offset="1" stop-color="#e4e9d3"/></linearGradient>
+    <linearGradient id="shine" x2="1" y2=".6"><stop stop-color="#fccd7f"/><stop offset="1" stop-color="#e9ad5a"/></linearGradient>
+    <g id="pop"><path fill="currentColor" d="M0 0C-27 0 -16 -116 0 -116S27 0 0 0"/><path d="M0 -88V9m0 -53L-8 -60m8 25 10 -21" stroke="#344f42" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+    <g id="home"><path d="M2 17h38V2H2z" fill="#fff8eb"/><path d="M2 2 20 -14 40 2" fill="#fff8eb" stroke="#456a56" stroke-width="4"/><path d="M13 -10v-4" stroke="#587765" stroke-width="4"/><path d="M18 17V6h7v11" fill="#986449"/><path d="M6 5h6v6H6z" fill="#e4ac5e"/></g>
+    </defs>
+    <rect width="650" height="610" fill="url(#sky)"/><circle cx="494" cy="149" r="77" fill="url(#shine)"/>
+    <g fill="#fffaf0" opacity=".83"><path d="M5 152q3-12 30-14Q56 98 93 127Q131 114 153 142Q174 138 195 152Z"/><path d="M455 192Q476 181 508 181Q541 142 583 169Q625 156 668 192Z"/></g>
+    <path d="M0 255 Q100 222 215 311 T457 306 Q580 210 679 218V610H0" fill="#c1cfb6"/>
+    <path d="M-20 329 Q104 251 285 334T672 257V610H0" fill="#96ad93"/>
+    <path d="M-50 487Q117 441 290 387T680 355V610H0" fill="#819d7f"/>
+    <path d="M-5 330Q170 320 347 524T700 524V610H0" fill="#64866c"/>
+    <path d="M625 355Q580 398 505 421T406 511" fill="none" stroke="#ddddb7" stroke-width="7"/>
+    <use href="#home" transform="translate(568 341) scale(1.36)"/>
+    <use href="#pop" transform="translate(557 366) scale(.64 .66)" color="#50765e"/>
+    <use href="#pop" transform="translate(628 365) scale(.56 .45)" color="#64866c"/>
+    <use href="#pop" transform="translate(47 366) scale(1.03 1.09)" color="#3c6951"/>
+    <use href="#pop" transform="translate(86 374) scale(1 1.63)" color="#456e57"/>
+    <path d="M0 364Q117 460 306 566Q450 531 650 394V613H0" fill="#42664f"/>
+    <path d="M0 559Q100 503 240 558T650 488V624H0" fill="#294f43"/>
+    <g fill="none" stroke="#40604f" stroke-width="3" stroke-linecap="round"><path d="M86 96q10-2 17 8 1-10 13-14m13-22q6-3 12 4 3-8 13-8m-8 42q7-1 11 5 2-7 10-8"/></g>
+    </svg>
+    </div>
+    </div></section>
   </main>
-
-  <footer class="site-footer frame">
-    <span>HH Family · Humble Home App</span>
-    <nav aria-label="Information">
-      <a href="https://www.instagram.com/hh_family_app/">Check out our Instagram</a>
-      <a href="./privacy.html">Privacy</a>
-      <a href="./terms.html">Terms</a>
-    </nav>
+  <footer class="frame">
+    <div class="ftlogo"><img src="./icons/hh-180.png" width="44" height="44" alt="">HH Family</div>
+    <a href="./about-hh.html">About HH</a>
+    <a href="https://www.instagram.com/hh_family_app/">Instagram</a>
+    <a href="./privacy.html">Privacy</a>
+    <a href="./terms.html">Terms</a>
   </footer>
 </body>
 </html>
