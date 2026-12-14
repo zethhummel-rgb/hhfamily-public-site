@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#fffaf1">
+  <meta name="description" content="Request a free invitation to the HH Family pilot for your household.">
+  <title>Sign up free · HH Family</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./homepage/weekend.css?v=1">
+  <script src="./homepage/signup.js?v=1" defer></script>
+</head>
+<body class="signup">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:0;height:0;position:absolute"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 5v6q0 7 9 11 9-4 9-11V5L12 2Z M8 11l3 3 5-5"/></symbol>
+</defs></svg>
+  <header>
+    <div class="frame nav">
+      <a class="logo" href="./" aria-label="HH Family home"><img src="./icons/hh-180.png" width="44" height="44" alt="">HH Family</a>
+      <nav class="links" aria-label="Main">
+        <a class="sign-in" href="https://app.hhfamily.ca/" data-app-return>Sign in</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+<article class="formcard" aria-labelledby="title">
+      <a class="back" href="./"><svg aria-hidden="true"><use href="#arrow"/></svg>Back to HH Family</a>
+      <div class="formcontent">
+        <div class="seal"><svg aria-hidden="true"><use href="#mail"/></svg></div>
+        <h1 id="title">Sign up free</h1>
+        <p>Request an invite for your household. I’ll review it and email you within 24 hours.</p>
+        <div class="signature">Zeth, founder of HH Family</div>
+        <form hidden method="post" data-endpoint="https://njpdqiwrwgoothkstoql.supabase.co/functions/v1/request-pilot-invitation">
+          <fieldset>
+            <legend class="sr-only">Request a free pilot invitation</legend>
+            <label>Your name<input name="name" autocomplete="name" maxlength="80" placeholder="First name" required></label>
+            <label>Email address<input name="email" autocomplete="email" type="email" inputmode="email" maxlength="254" placeholder="you@example.com" required></label>
+            <details>
+              <summary>Add a note or referral <span>(optional)</span></summary>
+              <label>Where did you hear about HH?<input name="source" maxlength="160" placeholder="A friend, Instagram…"></label>
+              <label>Anything else?<textarea name="message" rows="3" maxlength="1500"></textarea></label>
+            </details>
+            <div hidden aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <button class="cta" type="submit"><span>Send my request</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <small class="fine"><svg aria-hidden="true"><use href="#shield"/></svg>Free pilot · No credit card needed</small>
+          </fieldset>
+          <p class="status" role="status"></p>
+          <p class="error" role="alert"></p>
+        </form>
+        <p data-fallback><a href="https://app.hhfamily.ca/request-invitation.html">Open the invitation form</a></p>
+      </div>
+      <div class="success" hidden>
+        <div class="seal"><svg aria-hidden="true"><use href="#ok"/></svg></div>
+        <h2 tabindex="-1">Request received</h2>
+        <p>Thank you for signing up! Look for an email from HH Family within 24 hours. Please check your junk folder, too.</p>
+        <a href="./" class="cta">Back to HH Family</a>
+      </div>
+      <div class="question">
+        <a href="mailto:humblehomeapp@gmail.com">Have a question?</a>
+        <span aria-hidden="true">·</span>
+        <a href="#joining">Joining a household?</a>
+      </div>
+      <p id="joining">Ask your household admin to invite you from HH. If you already have an invitation, follow the link in that email to join the same household.</p>
+    </article>
+    <nav class="legal" aria-label="Policies">
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+    </nav>
+
+  </main>
+</body>
+</html>
