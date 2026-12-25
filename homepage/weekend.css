@@ -1165,6 +1165,23 @@ main:focus, .success h2:focus { outline: none; }
 .links .siteNav, .sign-in { white-space: nowrap; }
 .hero .cta:focus-visible, #request .cta:focus-visible { outline-color: #fff; }
 .home .goodbye .cta:hover { background: #ffe4ae; }
+.start-options {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.home .hero .start-options .cta {
+  min-width: 0;
+  height: 54px;
+  padding-inline: 24px;
+  gap: 24px;
+}
+.store-badge { display: block; border-radius: 9px; }
+.store-badge img { display: block; height: 54px; width: auto; }
+.store-badge:focus-visible { outline-color: white; }
+.home footer { flex-wrap: wrap; }
+.store-credit { flex-basis: 100%; color: var(--muted); font-size: 12px; }
 .home footer .ftlogo img { width: 33px; height: 33px; }
 .hero .scene img { display: block; }
 #google .dayinfo, .prep>div, .words, .viewer, .inviteExample { min-width: 0; }
@@ -1203,6 +1220,29 @@ main:focus, .success h2:focus { outline: none; }
   .home.from-app.scrolled .links .sign-in { display: flex; }
   .formcard .question a { font-size: 13px; }
   .home .goodbye .action { margin-inline: auto; }
+  .store-credit { text-align: center; text-wrap: pretty; }
+}
+
+@media (max-width:940px) {
+  .start-options { gap: 13px; }
+  .home .hero .start-options .cta {
+    flex: 1 0 auto;
+    max-width: 218px;
+    width: auto;
+    height: 48px;
+    padding-inline: 14px;
+    gap: 10px;
+    font-size: 16px;
+  }
+  .store-badge img { height: 48px; }
+}
+@media (max-width:780px) {
+  .hero .start-options { max-width: 375px; }
+  .home .hero .fine { justify-content: flex-start; }
+}
+@media (max-width:359px) {
+  .home .hero .start-options .cta { font-size: 15px; padding-inline: 9px; gap: 6px; height: 44px; }
+  .store-badge img { height: 44px; }
 }
 
 @media (max-width:369px) {
